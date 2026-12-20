@@ -1,0 +1,11 @@
+---
+title: "README"
+output: pdf
+---
+
+```{r}
+
+packages <- c("readr", "readxl", "meta", "metafor", "netmeta")
+install.packages(packages)
+```
+
